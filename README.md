@@ -2,8 +2,6 @@
 
 ### A full stack e-commerce website for clothing store.
 
-### [Live demo](https://dress-shop.vercel.app/)
-
 ## Screenshots
 
 ![Thumbnail](dress-home-page.png)
@@ -18,12 +16,6 @@
 - Cloudinary (for image hosting)
 - Stripe and Paypal (for payment)
 - Vercel (for deployment)
-
-### Clone Repository
-
-```
-git clone https://github.com/jrussumbrella/dress-shop-web.git
-```
 
 ### Client Installation
 
